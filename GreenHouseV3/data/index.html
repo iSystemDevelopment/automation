@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<!--
+  GreenHouse V3 — LittleFS dashboard
+  Copyright (c) 2025–2026 DIODAC ELECTRONICS / iSystem Development
+  License: MIT — see repository LICENSE
+-->
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenHouse Dashboard</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <!-- 🌿 GreenHouse Header -->
+  <header class="dashboard-header">
+    <i class="fas fa-seedling"></i> GreenHouse Dashboard
+  </header>
+
+  <div class="clock-container" id="clock">--:--</div>
+
+ <!-- 🌡️ Gauges Section -->
+  <div class="gauges">
+    <div class="gauge-container">
+      <h3>Temperature</h3>
+      <canvas id="tempGauge"></canvas>
+    </div>
+
+    <div class="gauge-container">
+      <h3>Humidity</h3>
+      <canvas id="humGauge"></canvas>
+    </div>
+
+    <div class="gauge-container">
+      <h3>Air Quality</h3>
+      <canvas id="airGauge"></canvas>
+    </div>
+
+    <div class="gauge-container">
+      <h3>Soil Moisture</h3>
+      <canvas id="moistGauge"></canvas>
+    </div>
+
+    <div class="gauge-container">
+      <h3>Water Level</h3>
+      <canvas id="waterGauge"></canvas>
+    </div>
+  </div>
+
+  <div class="indicators">
+    <div class="indicator" id="heater">Heater</div>
+    <div class="indicator" id="humidifier">Humidifier</div>
+    <div class="indicator" id="pump">Pump</div>
+    <div class="indicator" id="light">Light</div>
+    <div class="indicator" id="fan">Fan</div>
+    <div class="indicator" id="alarm">Alarm</div>
+  </div>
+
+  <!-- 🔹 Use Canvas Gauges Library -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-gauges@2.1.7/gauge.min.js"></script>
+<script src="/script.js?v=3"></script>
+</body>
+</html>

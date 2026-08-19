@@ -1,0 +1,9 @@
+# GreenHouse secrets — never commit
+secrets.h
+*.local.h
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+build/
+.pio/
